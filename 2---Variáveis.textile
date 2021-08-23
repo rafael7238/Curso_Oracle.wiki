@@ -70,3 +70,8 @@ BEGIN
     dbms_output.put_line('valor é: '|| :gmedia);
 
 END;
+
+
+# Declarar Variável por referência (%Type)
+	Declare 
+		vFirst_name employess.first_name%TYPE;
