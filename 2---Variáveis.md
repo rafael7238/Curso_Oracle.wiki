@@ -2,20 +2,14 @@
 SET SERVEROUTPUT ON
 
 DECLARE
-
     vnumero1 CONSTANT NUMBER(11, 2) := 1200.50;
-
 BEGIN
-
     dbms_output.put_line(vnumero1);
-
 EXCEPTION
-
     WHEN OTHERS THEN
-
         dbms_output.put_line('Erro Oracle: '
-                             || sqlcode
-                             || sqlerrm);
+                            || sqlcode
+                            || sqlerrm);
 END;
 
 
