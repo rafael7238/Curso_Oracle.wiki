@@ -39,7 +39,7 @@ Timestamp com Time Zone -> Armazena a data UTC
 		Vdata1 TIMESTAMP WITH TIME ZONE:= SYSTIMESTAMP;
 
 Timestamp com Local Time Zone -> Time do Client
-		Vdata2 TIMESTAMO WITH LOCAL TIME ZONE:= SYSTIMESTAMP;
+		Vdata2 TIMESTAMP WITH LOCAL TIME ZONE:= SYSTIMESTAMP;
 
 BINARY_INTEGER => Armazenamento de Dados inteiros, sem casas decimais.
 		Vvar1 BINARY_INTEGER:=4;
