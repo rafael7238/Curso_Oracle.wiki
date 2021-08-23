@@ -1,15 +1,23 @@
 # Constantes
 SET SERVEROUTPUT ON
+
 DECLARE
+
     vnumero1 CONSTANT NUMBER(11, 2) := 1200.50;
+
 BEGIN
+
     dbms_output.put_line(vnumero1);
+
 EXCEPTION
+
     WHEN OTHERS THEN
+
         dbms_output.put_line('Erro Oracle: '
                              || sqlcode
                              || sqlerrm);
 END;
+
 
 
 ***
@@ -43,11 +51,19 @@ BINARY_DOUBLE -> são opções do Number. 64 bits.
  Variáveis declaradas em ambiente externo ao bloco.
 
 SET SERVEROUTPUT ON
+
 	VARIABLE gmedia NUMBER;
+
 DECLARE
+
     vnumero1 NUMBER(11,2):=2000;
+
     vnumero2  NUMBER(11,2):=4000;
+
 BEGIN
+
     :gmedia:=(vnumero1+vnumero2)/2;
+
     dbms_output.put_line('valor é: '|| :gmedia);
+
 END;
