@@ -76,3 +76,22 @@ END;
 # Declarar Variável por referência (%Type)
 	Declare 
 		vFirst_name employess.first_name%TYPE;
+
+
+***
+
+Prefixando uma variável com a label do bloco:
+
+<< Bloco1 >>
+	Declare
+	Vbloco1 varchar(30) :=’bloco 1’;
+	Begin 
+		Dbms.output_putline(bloco1.vbloco1);
+	<< bloco2 >>
+		Declare	
+	               	Vbloco1 varchar(30) :=’bloco 1’;
+		Begin 
+		Dbms.output_putline(bloco1.vbloco1);
+Dbms.output_putline(bloco2.vbloco1);
+		End;
+	End;
