@@ -4,6 +4,15 @@ Chamado de Implícito.
 
 4 Atributos de Cursor:
 
+     SQL%ROWCOUNT;
+
+     SQL%FOUND;
+
+     SQL%NOTFOUND;
+
+     SQL%ISOPEN;
+
+
 
 O SQL%ISOPEN sempre retornará falso.
 
