@@ -1,0 +1,23 @@
+Sempre que executa um comando SQL, o servidor Oracle abre uma memória na qual o comando é analisado. 
+
+Chamado de Implícito.	
+
+4 Atributos de Cursor:
+
+
+O SQL%ISOPEN sempre retornará falso.
+
+SET SERVEROUTPUT ON
+DECLARE 
+    vDepartamento_id employees.department_id%type :=40;
+    vPercentual NUMBER(3):=10;
+BEGIN    
+    UPDATE employees set salary=salary * (1*vpercentual/100) where department_id=vdepartamento_id;
+    dbms_output.put_line('Número de Atualizações de emrpegados atualizado: '|| SQL%ROWCOUNT); 
+    --dbms_output.put_line('Linhas Afetadas TRUE or FALSE ' || SQL%NOTFOUND);
+    IF  SQL%FOUND THEN
+        dbms_output.put_line('Linhas Afetadas TRUE or FALSE ' ); 
+    END IF;    
+    ROLLBACK;
+    --COMMIT;
+END;
